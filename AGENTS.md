@@ -9,3 +9,5 @@
 - Keep numbers equal to the project's own README. Do not round them up.
 - Design: Apple style (system font, Apple greys, one blue accent, 44px targets, light and dark). Colours are variables at the top of `style.css`.
 - No JavaScript, trackers or outside fonts.
+- The resume here is a public copy: no phone number, bank names or employer figures. Its source is `~/Resume/Website/`. Never copy the full resume here.
+- `images/moneytrail.mp4` is a real MoneyTrail run, replayed at phone size with captions. `images/preview.jpg` is the picture shown when a link is shared.
