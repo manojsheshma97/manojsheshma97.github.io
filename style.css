@@ -43,3 +43,4 @@ footer{color:var(--mute);font-size:13px;letter-spacing:-.006em;padding:26px 0 ca
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}@view-transition{navigation:none}}
 @media print{.tile,.job,.head,.pick,.duo{animation:none}}
 .diagram{display:block}.diagram img{display:block;width:100%;height:auto}
+.read section:not(.band) .pick{background:var(--soft)}
