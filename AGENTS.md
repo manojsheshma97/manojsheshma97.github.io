@@ -10,4 +10,4 @@
 - Design: Apple style (system font, Apple greys, one blue accent, 44px targets, light and dark). Colours are variables at the top of `style.css`.
 - No JavaScript, trackers or outside fonts.
 - The resume here is a public copy: no phone number, bank names or money figures from an employer. Percentages such as "by 50%" are fine in it (user decided 2026-12-26). Never copy the full resume here.
-- `images/moneytrail.mp4` is a real MoneyTrail run, replayed at phone size with captions. `images/preview.jpg` is the picture shown when a link is shared.
+- `images/preview.jpg` is the picture shown when a link is shared.
